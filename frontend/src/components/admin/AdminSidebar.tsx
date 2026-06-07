@@ -24,9 +24,9 @@ export default function AdminSidebar() {
   };
 
   return (
-    <div className="fixed left-0 top-0 bottom-0 w-64 glass border-r border-white/5 flex flex-col z-40">
+    <div className="fixed left-0 top-0 bottom-0 w-64 glass border-r border-black/5 flex flex-col z-40">
       {/* Logo */}
-      <div className="p-6 border-b border-white/5">
+      <div className="p-6 border-b border-black/5">
         <div className="flex items-center gap-3">
           <div className="w-9 h-9 rounded-xl bg-gradient-primary flex items-center justify-center font-bold text-white text-sm shadow-glow">
             KR
@@ -49,7 +49,7 @@ export default function AdminSidebar() {
                 className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-medium ${
                   active
                     ? 'bg-primary-500/20 text-primary-300 border border-primary-500/25'
-                    : 'text-text-secondary hover:text-text-primary hover:bg-white/5'
+                    : 'text-text-secondary hover:text-text-primary hover:bg-black/5'
                 }`}
               >
                 <Icon size={17} />
@@ -66,14 +66,14 @@ export default function AdminSidebar() {
       {/* View Portfolio Link */}
       <div className="px-4 pb-2">
         <Link to="/" target="_blank"
-          className="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium text-text-muted hover:text-text-primary hover:bg-white/5 transition-all">
+          className="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium text-text-muted hover:text-text-primary hover:bg-black/5 transition-all">
           <HiExternalLink size={17} />
           View Portfolio
         </Link>
       </div>
 
       {/* User Info */}
-      <div className="p-4 border-t border-white/5">
+      <div className="p-4 border-t border-black/5">
         <div className="flex items-center gap-3 mb-3">
           <img
             src={user?.avatar || PROFILE_IMAGE}

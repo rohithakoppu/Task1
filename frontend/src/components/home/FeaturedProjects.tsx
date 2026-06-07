@@ -124,7 +124,7 @@ export default function FeaturedProjects() {
               {/* Tech Tags */}
               <div className="flex flex-wrap gap-1.5 mb-5">
                 {project.technologies?.slice(0, 3).map(tech => (
-                  <span key={tech} className="text-xs px-2 py-0.5 glass rounded-full text-text-muted border border-white/5">
+                  <span key={tech} className="text-xs px-2 py-0.5 glass rounded-full text-text-muted border border-black/5">
                     {tech}
                   </span>
                 ))}

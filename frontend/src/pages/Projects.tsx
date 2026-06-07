@@ -132,7 +132,7 @@ export default function Projects() {
             placeholder="Search projects..."
             value={search}
             onChange={e => setSearch(e.target.value)}
-            className="w-full glass rounded-xl pl-10 pr-4 py-3 text-sm text-text-primary placeholder-text-muted border border-white/5 focus:border-primary-500/40 outline-none transition-all bg-transparent"
+            className="w-full glass rounded-xl pl-10 pr-4 py-3 text-sm text-text-primary placeholder-text-muted border border-black/5 focus:border-primary-500/40 outline-none transition-all bg-transparent"
           />
         </div>
         <div className="flex flex-wrap gap-2">
@@ -197,7 +197,7 @@ export default function Projects() {
                   <p className="text-text-secondary text-sm leading-relaxed mb-4 line-clamp-2">{project.description}</p>
                   <div className="flex flex-wrap gap-1.5 mb-4">
                     {project.technologies.slice(0, 4).map(t => (
-                      <span key={t} className="text-xs px-2 py-0.5 glass rounded-full text-text-muted border border-white/5">{t}</span>
+                      <span key={t} className="text-xs px-2 py-0.5 glass rounded-full text-text-muted border border-black/5">{t}</span>
                     ))}
                   </div>
                   <div className="flex gap-3 text-xs text-text-muted">

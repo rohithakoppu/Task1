@@ -5,7 +5,7 @@ import { skillsAPI } from '../../lib/api';
 import type { Skill } from '../../types';
 
 const CATEGORIES = ['Programming Languages', 'Web Development', 'Backend', 'Database', 'AI/ML', 'Tools', 'Core Subjects', 'Other'];
-const emptyForm = { name: '', category: 'Programming Languages' as Skill['category'], proficiency: 80, color: '#8B5CF6', order: 0 };
+const emptyForm = { name: '', category: 'Programming Languages' as Skill['category'], proficiency: 80, color: '#D6447D', order: 0 };
 
 export default function AdminSkills() {
   const [skills, setSkills] = useState<Skill[]>([]);
@@ -54,7 +54,7 @@ export default function AdminSkills() {
     return acc;
   }, {} as Record<string, Skill[]>);
 
-  const inputClass = "w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted border border-white/5 focus:border-primary-500/40 outline-none transition-all bg-transparent";
+  const inputClass = "w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted border border-black/5 focus:border-primary-500/40 outline-none transition-all bg-transparent";
 
   return (
     <div className="max-w-5xl">
@@ -135,7 +135,7 @@ export default function AdminSkills() {
                   <label className="text-xs text-text-muted mb-1.5 block">Accent Color</label>
                   <div className="flex items-center gap-3">
                     <input type="color" value={form.color} onChange={e => setForm(f => ({ ...f, color: e.target.value }))} className="w-12 h-10 rounded-lg cursor-pointer bg-transparent border-0" />
-                    <input className={`${inputClass} flex-1`} value={form.color} onChange={e => setForm(f => ({ ...f, color: e.target.value }))} placeholder="#8B5CF6" />
+                    <input className={`${inputClass} flex-1`} value={form.color} onChange={e => setForm(f => ({ ...f, color: e.target.value }))} placeholder="#D6447D" />
                   </div>
                 </div>
                 <div>

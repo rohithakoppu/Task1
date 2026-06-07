@@ -14,16 +14,16 @@ const fallbackSkills: Skill[] = [
   { _id: '5', name: 'HTML', category: 'Web Development', proficiency: 90, color: '#E34F26', order: 1 },
   { _id: '6', name: 'CSS', category: 'Web Development', proficiency: 88, color: '#1572B6', order: 2 },
   { _id: '7', name: 'JavaScript', category: 'Web Development', proficiency: 82, color: '#F7DF1E', order: 3 },
-  { _id: '8', name: 'Responsive Design', category: 'Web Development', proficiency: 85, color: '#8B5CF6', order: 4 },
-  { _id: '9', name: 'Prompt Engineering', category: 'AI/ML', proficiency: 85, color: '#8B5CF6', order: 1 },
-  { _id: '10', name: 'AI Assisted Dev', category: 'AI/ML', proficiency: 88, color: '#EC4899', order: 2 },
+  { _id: '8', name: 'Responsive Design', category: 'Web Development', proficiency: 85, color: '#D6447D', order: 4 },
+  { _id: '9', name: 'Prompt Engineering', category: 'AI/ML', proficiency: 85, color: '#D6447D', order: 1 },
+  { _id: '10', name: 'AI Assisted Dev', category: 'AI/ML', proficiency: 88, color: '#9C2F55', order: 2 },
   { _id: '11', name: 'AI Workflow Design', category: 'AI/ML', proficiency: 80, color: '#60A5FA', order: 3 },
   { _id: '12', name: 'VS Code', category: 'Tools', proficiency: 92, color: '#007ACC', order: 1 },
   { _id: '13', name: 'Git', category: 'Tools', proficiency: 80, color: '#F05032', order: 2 },
   { _id: '14', name: 'GitHub', category: 'Tools', proficiency: 82, color: '#6E40C9', order: 3 },
   { _id: '15', name: 'Data Structures', category: 'Core Subjects', proficiency: 80, color: '#10B981', order: 1 },
   { _id: '16', name: 'DBMS', category: 'Core Subjects', proficiency: 75, color: '#3B82F6', order: 2 },
-  { _id: '17', name: 'Operating Systems', category: 'Core Subjects', proficiency: 72, color: '#EC4899', order: 3 },
+  { _id: '17', name: 'Operating Systems', category: 'Core Subjects', proficiency: 72, color: '#9C2F55', order: 3 },
 ];
 
 const aiTools = [
@@ -47,7 +47,7 @@ function SkillBar({ skill, index, inView }: { skill: Skill; index: number; inVie
         <span className="font-medium text-text-primary group-hover:text-primary-300 transition-colors">
           {skill.name}
         </span>
-        <span className="text-xs font-bold px-2 py-0.5 rounded-full" style={{ color: skill.color, background: `${skill.color}15` }}>
+        <span className="text-xs font-bold px-2 py-0.5 rounded-full text-primary-600 bg-primary-500/10">
           {skill.proficiency}%
         </span>
       </div>
@@ -57,7 +57,6 @@ function SkillBar({ skill, index, inView }: { skill: Skill; index: number; inVie
           initial={{ width: 0 }}
           animate={inView ? { width: `${skill.proficiency}%` } : { width: 0 }}
           transition={{ duration: 1.2, delay: index * 0.06 + 0.2, ease: [0.4, 0, 0.2, 1] }}
-          style={{ background: `linear-gradient(90deg, ${skill.color}80, ${skill.color})` }}
         />
       </div>
     </motion.div>
@@ -117,9 +116,9 @@ export default function Skills() {
           {Object.entries(grouped).map(([cat, catSkills]) => (
             <div key={cat}>
               <div className="flex items-center gap-3 mb-6">
-                <div className="h-px flex-1 bg-white/5" />
+                <div className="h-px flex-1 bg-black/5" />
                 <h3 className="text-sm font-semibold text-text-muted uppercase tracking-wider">{cat}</h3>
-                <div className="h-px flex-1 bg-white/5" />
+                <div className="h-px flex-1 bg-black/5" />
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                 {catSkills.map((skill, i) => <SkillBar key={skill._id} skill={skill} index={i} inView={inView} />)}
@@ -161,14 +160,14 @@ export default function Skills() {
         initial={{ opacity: 0, y: 20 }}
         animate={inView ? { opacity: 1, y: 0 } : {}}
         className="mt-20 glass rounded-3xl p-10"
-        style={{ background: 'linear-gradient(135deg, rgba(139,92,246,0.08), rgba(236,72,153,0.05))' }}
+        style={{ background: 'linear-gradient(135deg, rgba(214,68,125,0.08), rgba(156,47,85,0.05))' }}
       >
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           {[
-            { value: '9.2', label: 'CGPA', color: '#F59E0B' },
-            { value: '10+', label: 'Projects Built', color: '#8B5CF6' },
-            { value: '5+', label: 'AI Tools Used', color: '#EC4899' },
-            { value: '2+', label: 'Years Coding', color: '#60A5FA' },
+            { value: '9.2', label: 'CGPA', color: '#C2185B' },
+            { value: '10+', label: 'Projects Built', color: '#D6447D' },
+            { value: '5+', label: 'AI Tools Used', color: '#9C2F55' },
+            { value: '2+', label: 'Years Coding', color: '#E07AA0' },
           ].map(stat => (
             <div key={stat.label}>
               <div className="text-4xl font-display font-black mb-2" style={{ color: stat.color }}>{stat.value}</div>

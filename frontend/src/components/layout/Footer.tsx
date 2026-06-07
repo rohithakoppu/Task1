@@ -20,7 +20,7 @@ const footerLinks = [
 
 export default function Footer() {
   return (
-    <footer className="relative border-t border-white/5 bg-surface/30 backdrop-blur-sm">
+    <footer className="relative border-t border-black/5 bg-surface/30 backdrop-blur-sm">
       <div className="max-w-7xl mx-auto px-6 lg:px-16 py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           {/* Brand */}
@@ -79,7 +79,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="mt-12 pt-8 border-t border-black/5 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-text-muted text-sm">
             © {new Date().getFullYear()} Koppu Rohitha. All rights reserved.
           </p>

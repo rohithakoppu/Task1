@@ -27,7 +27,7 @@ export default function ContactPreview() {
       <div className="glass rounded-3xl overflow-hidden">
         <div className="grid grid-cols-1 lg:grid-cols-2">
           {/* Left Info */}
-          <div className="p-10 lg:p-14" style={{ background: 'linear-gradient(135deg, rgba(139,92,246,0.1), rgba(236,72,153,0.05))' }}>
+          <div className="p-10 lg:p-14" style={{ background: 'linear-gradient(135deg, rgba(214,68,125,0.1), rgba(156,47,85,0.05))' }}>
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               animate={inView ? { opacity: 1, x: 0 } : {}}
@@ -99,7 +99,7 @@ export default function ContactPreview() {
                       onChange={e => setForm(f => ({ ...f, name: e.target.value }))}
                       required
                       placeholder="Ananya Sharma"
-                      className="w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted outline-none focus:border-primary-500/50 transition-all border border-white/5 focus:border-primary-500/40 bg-transparent"
+                      className="w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted outline-none focus:border-primary-500/50 transition-all border border-black/5 focus:border-primary-500/40 bg-transparent"
                     />
                   </div>
                   <div>
@@ -110,7 +110,7 @@ export default function ContactPreview() {
                       onChange={e => setForm(f => ({ ...f, email: e.target.value }))}
                       required
                       placeholder="you@example.com"
-                      className="w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted outline-none border border-white/5 focus:border-primary-500/40 transition-all bg-transparent"
+                      className="w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted outline-none border border-black/5 focus:border-primary-500/40 transition-all bg-transparent"
                     />
                   </div>
                 </div>
@@ -122,7 +122,7 @@ export default function ContactPreview() {
                     required
                     rows={5}
                     placeholder="Hi Rohitha, I'd love to collaborate on..."
-                    className="w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted outline-none border border-white/5 focus:border-primary-500/40 transition-all resize-none bg-transparent"
+                    className="w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted outline-none border border-black/5 focus:border-primary-500/40 transition-all resize-none bg-transparent"
                   />
                 </div>
                 {status === 'error' && (

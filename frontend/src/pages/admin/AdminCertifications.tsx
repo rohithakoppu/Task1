@@ -56,7 +56,7 @@ export default function AdminCertifications() {
     fetchCerts();
   };
 
-  const inputClass = "w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted border border-white/5 focus:border-primary-500/40 outline-none transition-all bg-transparent";
+  const inputClass = "w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted border border-black/5 focus:border-primary-500/40 outline-none transition-all bg-transparent";
 
   return (
     <div className="max-w-5xl">
@@ -109,7 +109,7 @@ export default function AdminCertifications() {
               initial={{ scale: 0.9, y: 20 }} animate={{ scale: 1, y: 0 }} exit={{ scale: 0.9, y: 20 }}
               className="glass-strong rounded-3xl w-full max-w-lg max-h-[90vh] overflow-y-auto"
             >
-              <div className="sticky top-0 glass border-b border-white/5 px-8 py-5 flex items-center justify-between rounded-t-3xl">
+              <div className="sticky top-0 glass border-b border-black/5 px-8 py-5 flex items-center justify-between rounded-t-3xl">
                 <h2 className="font-display font-bold text-lg text-text-primary">{editing ? 'Edit Certificate' : 'Add Certificate'}</h2>
                 <button onClick={() => setShowModal(false)} className="w-8 h-8 glass rounded-lg flex items-center justify-center text-text-muted hover:text-text-primary"><HiX size={16} /></button>
               </div>

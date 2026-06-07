@@ -42,7 +42,7 @@ export default function Contact() {
     }
   };
 
-  const inputClass = "w-full glass rounded-xl px-4 py-3.5 text-sm text-text-primary placeholder-text-muted border border-white/5 focus:border-primary-500/40 outline-none transition-all bg-transparent";
+  const inputClass = "w-full glass rounded-xl px-4 py-3.5 text-sm text-text-primary placeholder-text-muted border border-black/5 focus:border-primary-500/40 outline-none transition-all bg-transparent";
 
   return (
     <div className="pt-28 pb-24 px-6 lg:px-16 max-w-7xl mx-auto" ref={ref}>

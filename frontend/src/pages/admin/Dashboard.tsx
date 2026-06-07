@@ -34,10 +34,10 @@ export default function Dashboard() {
   }, []);
 
   const cards = [
-    { label: 'Projects', value: stats.projects, icon: HiFolder, color: '#8B5CF6', path: '/admin/projects' },
+    { label: 'Projects', value: stats.projects, icon: HiFolder, color: '#D6447D', path: '/admin/projects' },
     { label: 'Skills', value: stats.skills, icon: HiLightningBolt, color: '#3B82F6', path: '/admin/skills' },
     { label: 'Certifications', value: stats.certifications, icon: HiAcademicCap, color: '#10B981', path: '/admin/certifications' },
-    { label: 'Messages', value: stats.messages, icon: HiInbox, color: '#EC4899', path: '/admin/messages', badge: stats.unreadMessages },
+    { label: 'Messages', value: stats.messages, icon: HiInbox, color: '#9C2F55', path: '/admin/messages', badge: stats.unreadMessages },
   ];
 
   const quickActions = [
@@ -76,7 +76,7 @@ export default function Dashboard() {
                 <Icon style={{ color }} size={20} />
               </div>
               {loading ? (
-                <div className="h-8 w-12 bg-white/10 rounded animate-pulse mb-1" />
+                <div className="h-8 w-12 bg-black/8 rounded animate-pulse mb-1" />
               ) : (
                 <div className="text-3xl font-display font-black mb-1" style={{ color }}>{value}</div>
               )}
@@ -108,7 +108,7 @@ export default function Dashboard() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.5 }}
         className="mt-10 glass rounded-2xl p-6"
-        style={{ background: 'linear-gradient(135deg, rgba(139,92,246,0.08), rgba(236,72,153,0.04))' }}
+        style={{ background: 'linear-gradient(135deg, rgba(214,68,125,0.08), rgba(156,47,85,0.04))' }}
       >
         <h3 className="font-semibold text-text-primary mb-2">Your Portfolio is Live</h3>
         <p className="text-text-muted text-sm mb-4">All changes made here are reflected on the public portfolio instantly.</p>

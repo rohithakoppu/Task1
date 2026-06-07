@@ -26,7 +26,7 @@ const skillCategories = [
     icon: RiCodeSSlashLine,
     title: 'Programming Languages',
     skills: ['Java', 'Python', 'C', 'C++'],
-    color: '#8B5CF6',
+    color: '#D6447D',
   },
   {
     icon: HiLightningBolt,
@@ -38,7 +38,7 @@ const skillCategories = [
     icon: RiBrainLine,
     title: 'AI & Tools',
     skills: ['Prompt Engineering', 'Claude AI', 'ChatGPT', 'Git', 'GitHub', 'VS Code'],
-    color: '#EC4899',
+    color: '#9C2F55',
   },
   {
     icon: HiAcademicCap,
@@ -74,7 +74,7 @@ export default function Resume() {
       <motion.div
         initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}
         className="glass rounded-3xl p-8 mb-8"
-        style={{ background: 'linear-gradient(135deg, rgba(139,92,246,0.08), rgba(236,72,153,0.04))' }}
+        style={{ background: 'linear-gradient(135deg, rgba(214,68,125,0.08), rgba(156,47,85,0.04))' }}
       >
         <div className="flex flex-col md:flex-row gap-6 items-start">
           <div className="w-20 h-20 rounded-2xl bg-gradient-primary flex-shrink-0 flex items-center justify-center font-bold text-white text-2xl shadow-glow">
@@ -102,7 +102,7 @@ export default function Resume() {
         <div className="flex items-center gap-3 mb-6">
           <HiAcademicCap className="text-primary-400" size={20} />
           <h2 className="text-xl font-display font-bold text-text-primary">Education</h2>
-          <div className="h-px flex-1 bg-white/5" />
+          <div className="h-px flex-1 bg-black/5" />
         </div>
         <div className="space-y-4">
           {education.map((edu, i) => (
@@ -141,7 +141,7 @@ export default function Resume() {
         <div className="flex items-center gap-3 mb-6">
           <RiCodeSSlashLine className="text-primary-400" size={20} />
           <h2 className="text-xl font-display font-bold text-text-primary">Technical Skills</h2>
-          <div className="h-px flex-1 bg-white/5" />
+          <div className="h-px flex-1 bg-black/5" />
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {skillCategories.map(({ icon: Icon, title, skills, color }, i) => (
@@ -160,7 +160,7 @@ export default function Resume() {
               </div>
               <div className="flex flex-wrap gap-2">
                 {skills.map(s => (
-                  <span key={s} className="text-xs glass px-3 py-1 rounded-full text-text-secondary border border-white/5">{s}</span>
+                  <span key={s} className="text-xs glass px-3 py-1 rounded-full text-text-secondary border border-black/5">{s}</span>
                 ))}
               </div>
             </motion.div>
@@ -172,7 +172,7 @@ export default function Resume() {
       <motion.div
         initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6 }}
         className="glass rounded-3xl p-8"
-        style={{ background: 'linear-gradient(135deg, rgba(139,92,246,0.08), rgba(96,165,250,0.04))' }}
+        style={{ background: 'linear-gradient(135deg, rgba(214,68,125,0.08), rgba(242,166,190,0.04))' }}
       >
         <div className="flex items-center gap-3 mb-4">
           <RiBrainLine className="text-primary-400" size={20} />

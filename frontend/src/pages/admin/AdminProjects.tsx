@@ -75,7 +75,7 @@ export default function AdminProjects() {
     fetchProjects();
   };
 
-  const inputClass = "w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted border border-white/5 focus:border-primary-500/40 outline-none transition-all bg-transparent";
+  const inputClass = "w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted border border-black/5 focus:border-primary-500/40 outline-none transition-all bg-transparent";
 
   return (
     <div className="max-w-6xl">
@@ -146,7 +146,7 @@ export default function AdminProjects() {
               exit={{ scale: 0.9, y: 20 }}
               className="glass-strong rounded-3xl w-full max-w-2xl max-h-[90vh] overflow-y-auto"
             >
-              <div className="sticky top-0 glass border-b border-white/5 px-8 py-5 flex items-center justify-between rounded-t-3xl">
+              <div className="sticky top-0 glass border-b border-black/5 px-8 py-5 flex items-center justify-between rounded-t-3xl">
                 <h2 className="font-display font-bold text-lg text-text-primary">
                   {editing ? 'Edit Project' : 'Add New Project'}
                 </h2>

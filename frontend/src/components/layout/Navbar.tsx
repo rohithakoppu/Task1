@@ -117,13 +117,13 @@ export default function Navbar() {
                   className={`px-4 py-3 rounded-xl text-sm font-medium transition-all ${
                     isActive(link.path)
                       ? 'bg-primary-500/20 text-primary-400 border border-primary-500/30'
-                      : 'text-text-secondary hover:text-text-primary hover:bg-white/5'
+                      : 'text-text-secondary hover:text-text-primary hover:bg-black/5'
                   }`}
                 >
                   {link.label}
                 </Link>
               ))}
-              <div className="mt-2 pt-4 border-t border-white/10">
+              <div className="mt-2 pt-4 border-t border-black/8">
                 <a href="/resume" className="btn-primary w-full justify-center text-sm">
                   <RiDownloadLine />
                   <span>Download CV</span>

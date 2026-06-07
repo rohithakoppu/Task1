@@ -21,18 +21,18 @@ export const getCategoryColor = (category: string): string => {
     'Web Development': '#3B82F6',
     'Backend': '#10B981',
     'Database': '#F59E0B',
-    'AI/ML': '#8B5CF6',
-    'Tools': '#EC4899',
+    'AI/ML': '#D6447D',
+    'Tools': '#9C2F55',
     'Core Subjects': '#60A5FA',
     'Other': '#9CA3AF',
-    'Full Stack': '#8B5CF6',
+    'Full Stack': '#D6447D',
     'Frontend': '#3B82F6',
     'Mobile': '#10B981',
-    'UI Design': '#EC4899',
+    'UI Design': '#9C2F55',
   };
   return colors[category] || '#9CA3AF';
 };
 
-export const PROFILE_IMAGE = '/profile.jpeg';
+export const PROFILE_IMAGE = '/profile.png';
 
-export const PROFILE_IMAGE_FULL = '/profile.jpeg';
+export const PROFILE_IMAGE_FULL = '/profile.png';

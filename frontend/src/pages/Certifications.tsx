@@ -18,9 +18,9 @@ const fallbackCerts: Certification[] = [
 
 const categoryColors: Record<string, string> = {
   'Course': '#3B82F6',
-  'AI': '#8B5CF6',
+  'AI': '#D6447D',
   'Programming': '#F59E0B',
-  'Hackathon': '#EC4899',
+  'Hackathon': '#9C2F55',
   'Internship': '#10B981',
   'Achievement': '#F97316',
   'Other': '#9CA3AF',

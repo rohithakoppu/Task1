@@ -57,7 +57,7 @@ export default function AdminLogin() {
                 onChange={e => setEmail(e.target.value)}
                 required
                 placeholder="rohithakoppu2007@gmail.com"
-                className="w-full glass rounded-xl px-4 py-3.5 text-sm text-text-primary placeholder-text-muted border border-white/5 focus:border-primary-500/40 outline-none transition-all bg-transparent"
+                className="w-full glass rounded-xl px-4 py-3.5 text-sm text-text-primary placeholder-text-muted border border-black/5 focus:border-primary-500/40 outline-none transition-all bg-transparent"
               />
             </div>
             <div>
@@ -69,7 +69,7 @@ export default function AdminLogin() {
                   onChange={e => setPassword(e.target.value)}
                   required
                   placeholder="••••••••"
-                  className="w-full glass rounded-xl px-4 py-3.5 pr-12 text-sm text-text-primary placeholder-text-muted border border-white/5 focus:border-primary-500/40 outline-none transition-all bg-transparent"
+                  className="w-full glass rounded-xl px-4 py-3.5 pr-12 text-sm text-text-primary placeholder-text-muted border border-black/5 focus:border-primary-500/40 outline-none transition-all bg-transparent"
                 />
                 <button
                   type="button"
@@ -101,7 +101,7 @@ export default function AdminLogin() {
             </button>
           </form>
 
-          <div className="mt-6 pt-6 border-t border-white/5 text-center">
+          <div className="mt-6 pt-6 border-t border-black/5 text-center">
             <p className="text-xs text-text-muted">
               Protected admin area. Unauthorized access is prohibited.
             </p>

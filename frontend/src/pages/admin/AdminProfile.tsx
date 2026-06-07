@@ -49,7 +49,7 @@ export default function AdminProfile() {
     } finally { setChangingPass(false); }
   };
 
-  const inputClass = "w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted border border-white/5 focus:border-primary-500/40 outline-none transition-all bg-transparent";
+  const inputClass = "w-full glass rounded-xl px-4 py-3 text-sm text-text-primary placeholder-text-muted border border-black/5 focus:border-primary-500/40 outline-none transition-all bg-transparent";
 
   return (
     <div className="max-w-3xl space-y-8">

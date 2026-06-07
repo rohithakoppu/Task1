@@ -211,7 +211,7 @@ export default function About() {
         initial={{ opacity: 0, y: 20 }}
         animate={inView ? { opacity: 1, y: 0 } : {}}
         className="glass rounded-3xl p-10 lg:p-14 text-center"
-        style={{ background: 'linear-gradient(135deg, rgba(139,92,246,0.08), rgba(236,72,153,0.05))' }}
+        style={{ background: 'linear-gradient(135deg, rgba(214,68,125,0.08), rgba(156,47,85,0.05))' }}
       >
         <div className="text-4xl mb-6">
           <HiHeart className="text-secondary-500 mx-auto" />

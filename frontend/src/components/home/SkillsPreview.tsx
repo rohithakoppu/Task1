@@ -13,7 +13,7 @@ const previewSkills = [
   { name: 'React.js', proficiency: 80, color: '#61DAFB' },
   { name: 'Python', proficiency: 75, color: '#3776AB' },
   { name: 'Java', proficiency: 78, color: '#F89820' },
-  { name: 'Prompt Engineering', proficiency: 85, color: '#8B5CF6' },
+  { name: 'Prompt Engineering', proficiency: 85, color: '#D6447D' },
   { name: 'Git & GitHub', proficiency: 80, color: '#F05032' },
 ];
 
@@ -59,7 +59,7 @@ export default function SkillsPreview() {
           >
             <div className="flex items-center justify-between mb-3">
               <span className="font-medium text-text-primary text-sm">{skill.name}</span>
-              <span className="text-xs font-bold" style={{ color: skill.color }}>{skill.proficiency}%</span>
+              <span className="text-xs font-bold text-primary-600">{skill.proficiency}%</span>
             </div>
             <div className="progress-bar">
               <motion.div
@@ -67,7 +67,6 @@ export default function SkillsPreview() {
                 initial={{ width: 0 }}
                 animate={inView ? { width: `${skill.proficiency}%` } : { width: 0 }}
                 transition={{ duration: 1.2, delay: index * 0.08 + 0.3, ease: 'easeOut' }}
-                style={{ background: `linear-gradient(90deg, ${skill.color}80, ${skill.color})` }}
               />
             </div>
           </motion.div>

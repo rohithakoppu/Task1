@@ -4,8 +4,8 @@
 
 @layer base {
   :root {
-    --background: 10 11 20;
-    --foreground: 249 250 251;
+    --background: 253 241 244;
+    --foreground: 43 39 48;
   }
 
   * {
@@ -21,53 +21,57 @@
   }
 
   body {
-    background-color: #0A0B14;
-    color: #F9FAFB;
+    background-color: #FDF1F4;
+    background-image:
+      radial-gradient(at 85% 0%, rgba(214,68,125,0.08) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, rgba(156,47,85,0.06) 0px, transparent 50%);
+    background-attachment: fixed;
+    color: #2B2730;
     font-family: 'Inter', 'Plus Jakarta Sans', sans-serif;
     line-height: 1.6;
     overflow-x: hidden;
   }
 
   ::-webkit-scrollbar { width: 6px; }
-  ::-webkit-scrollbar-track { background: #0A0B14; }
-  ::-webkit-scrollbar-thumb { background: rgba(139, 92, 246, 0.5); border-radius: 3px; }
-  ::-webkit-scrollbar-thumb:hover { background: rgba(139, 92, 246, 0.8); }
+  ::-webkit-scrollbar-track { background: #FDF1F4; }
+  ::-webkit-scrollbar-thumb { background: rgba(214, 68, 125, 0.4); border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(214, 68, 125, 0.65); }
 
-  ::selection { background: rgba(139, 92, 246, 0.3); color: #F9FAFB; }
+  ::selection { background: rgba(214, 68, 125, 0.18); color: #2B2730; }
 }
 
 @layer components {
   .glass {
-    background: rgba(255, 255, 255, 0.04);
+    background: rgba(255, 255, 255, 0.65);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(214, 68, 125, 0.12);
   }
 
   .glass-strong {
-    background: rgba(255, 255, 255, 0.07);
+    background: rgba(255, 255, 255, 0.85);
     backdrop-filter: blur(30px);
     -webkit-backdrop-filter: blur(30px);
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(214, 68, 125, 0.16);
   }
 
   .gradient-text {
-    background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+    background: linear-gradient(135deg, #E0699A 0%, #C2185B 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
   .gradient-text-blue {
-    background: linear-gradient(135deg, #60A5FA 0%, #8B5CF6 100%);
+    background: linear-gradient(135deg, #C2185B 0%, #9C2F55 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-white;
-    background: linear-gradient(135deg, #8B5CF6, #EC4899);
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-semibold text-white;
+    background: linear-gradient(135deg, #E0699A, #C2185B);
     transition: all 0.3s ease;
     position: relative;
     overflow: hidden;
@@ -77,26 +81,26 @@
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(135deg, #7C3AED, #DB2777);
+    background: linear-gradient(135deg, #C2185B, #9C2F55);
     opacity: 0;
     transition: opacity 0.3s ease;
   }
 
   .btn-primary:hover::before { opacity: 1; }
-  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(139, 92, 246, 0.5); }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(214, 68, 125, 0.35); }
   .btn-primary span { position: relative; z-index: 1; }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold;
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    color: #F9FAFB;
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-semibold;
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(214, 68, 125, 0.35);
+    color: #C2185B;
     transition: all 0.3s ease;
   }
 
   .btn-secondary:hover {
-    background: rgba(139, 92, 246, 0.15);
-    border-color: rgba(139, 92, 246, 0.4);
+    background: rgba(214, 68, 125, 0.08);
+    border-color: rgba(214, 68, 125, 0.5);
     transform: translateY(-2px);
   }
 
@@ -106,15 +110,12 @@
 
   .card-hover:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 40px rgba(0,0,0,0.5), 0 0 20px rgba(139,92,246,0.2);
+    box-shadow: 0 12px 40px rgba(214,68,125,0.18);
   }
 
   .section-title {
     @apply text-3xl md:text-4xl font-bold font-display;
-    background: linear-gradient(135deg, #F9FAFB 0%, rgba(249,250,251,0.7) 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: #2B2730;
   }
 
   .noise-overlay {
@@ -128,13 +129,13 @@
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
     pointer-events: none;
     z-index: 0;
-    opacity: 0.3;
+    opacity: 0.15;
   }
 
   .progress-bar {
     height: 6px;
     border-radius: 3px;
-    background: rgba(255, 255, 255, 0.08);
+    background: rgba(214, 68, 125, 0.12);
     overflow: hidden;
     position: relative;
   }
@@ -142,7 +143,7 @@
   .progress-fill {
     height: 100%;
     border-radius: 3px;
-    background: linear-gradient(90deg, #8B5CF6, #EC4899);
+    background: linear-gradient(90deg, #E0699A, #C2185B);
     position: relative;
     transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
   }
@@ -151,8 +152,8 @@
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: #8B5CF6;
-    box-shadow: 0 0 10px rgba(139, 92, 246, 0.8);
+    background: #D6447D;
+    box-shadow: 0 0 10px rgba(214, 68, 125, 0.6);
     animation: glow-pulse 2s ease-in-out infinite;
   }
 }
